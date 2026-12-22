@@ -1,0 +1,63 @@
+/* AS — ARTIST BRAND · Arabic (RTL) typography and mirroring. Loaded last. */
+:root{
+  --serif:"Amiri","Noto Naskh Arabic","Traditional Arabic","Times New Roman",serif;
+  --sans:"Tajawal","Segoe UI",Tahoma,"Helvetica Neue",Arial,sans-serif;
+  --latin-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --latin-sans:"Jost","Helvetica Neue",Arial,sans-serif;
+}
+body{font-size:1.05rem;line-height:1.9;font-weight:400}
+/* Arabic letters must stay joined: no letter-spacing, no italics */
+html[dir=rtl] body *{letter-spacing:0;text-transform:none}
+em{font-style:normal}
+/* Latin brand identity keeps its refined spacing */
+.logo{direction:ltr}
+html[dir=rtl] .logo .logo-as,html[dir=rtl] .pre-as{font-family:var(--latin-serif);letter-spacing:.06em}
+html[dir=rtl] .logo-sub b{font-family:var(--latin-sans);letter-spacing:.36em;font-size:.6rem}
+html[dir=rtl] .logo-sub i{font-family:var(--latin-sans);letter-spacing:.42em;font-size:.52rem}
+html[dir=rtl] .pre-name{font-family:var(--latin-sans);letter-spacing:.5em}
+html[dir=rtl] .foot-tag{font-family:var(--latin-sans);letter-spacing:.3em;direction:ltr;text-align:right}
+html[dir=rtl] .step b,html[dir=rtl] .ha-cap{font-family:var(--latin-serif)}
+
+/* headings */
+h1,h2,h3{font-weight:400;line-height:1.35}
+.hero h1{font-size:clamp(2.8rem,7.4vw,7.4rem);line-height:1.2}
+.page-hero h1{font-size:clamp(2.6rem,6.4vw,6rem);line-height:1.25}
+.h2{font-size:clamp(2.1rem,4.6vw,4.2rem)}
+.statement blockquote{font-size:clamp(2.3rem,6.2vw,6.2rem);line-height:1.3}
+.line{padding-block:.12em .24em;margin-block:-.12em -.24em}
+.card-info h3{font-size:1.6rem;line-height:1.3}
+.step h3,.value h3{line-height:1.4}
+.lead{font-size:clamp(1.1rem,1.5vw,1.3rem)}
+.marquee{direction:ltr}
+.marquee span{font-style:normal}
+
+/* small labels need more size in Arabic */
+.eyebrow{font-size:.95rem;font-weight:500}
+.nav-links a{font-size:1.02rem}
+.btn{font-size:1rem;font-weight:500}
+.tlink,.chip,.link{font-size:.95rem}
+.card .cat,.shop-count,.sort label,.field label,.field .lab,.crumbs,.avail,.badge,.ha-cap,.scroll-cue,.mobile-menu small,.foot-grid h4,.info-list span,.plate span,.crow-meta{font-size:.88rem}
+.field input,.field textarea,.search{font-size:1.05rem}
+.mobile-menu nav a{line-height:1.4}
+input[type=tel],input[type=email]{direction:ltr;text-align:right}
+
+/* mirroring */
+[dir=rtl] .scroll-cue{left:auto;right:var(--gut)}
+[dir=rtl] .scroll-cue::after{transform-origin:right}
+[dir=rtl] .nav-links a::after{transform-origin:left}
+[dir=rtl] .nav-links a:hover::after,[dir=rtl] .nav-links a[aria-current=page]::after{transform-origin:right}
+[dir=rtl] .badge{left:auto;right:14px}
+[dir=rtl] .price .old{margin-right:0;margin-left:.6rem}
+[dir=rtl] .sort select{padding:.5rem 0 .5rem 1.4rem}
+[dir=rtl] .drawer{right:auto;left:0;transform:translateX(-100%)}
+[dir=rtl] .drawer.open{transform:none}
+[dir=rtl] .modal-x{right:auto;left:6px}
+[dir=rtl] .crow-end{text-align:end}
+[dir=rtl] .toast{border-left:0;border-right:2px solid var(--bronze)}
+[dir=rtl] .step{padding:2rem 0 0 clamp(1rem,2vw,2rem)}
+[dir=rtl] .step+.step{padding-left:clamp(1rem,2vw,2rem);padding-right:clamp(1rem,2vw,2rem);border-left:0;border-right:1px solid var(--line)}
+@media(max-width:1024px){[dir=rtl] .step:nth-child(3){border-right:0;padding-right:0}}
+@media(max-width:600px){
+  [dir=rtl] .step,[dir=rtl] .step+.step{border-right:0;padding-left:0;padding-right:0}
+  [dir=rtl] .crow-end{text-align:start}
+}
