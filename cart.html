@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>حقيبتك — AS ARTIST BRAND</title>
+<meta name="description" content="راجع أعمالك الفنية المختارة وأتمم طلبك عبر واتساب مع AS — ARTIST BRAND.">
+<meta name="theme-color" content="#191919">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AS — ARTIST BRAND">
+<meta property="og:title" content="حقيبتك — AS ARTIST BRAND">
+<meta property="og:description" content="راجع أعمالك الفنية المختارة وأتمم طلبك عبر واتساب مع AS — ARTIST BRAND.">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<link rel="stylesheet" href="assets/css/rtl.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="cart">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div id="shell-header"></div>
+<main id="main">
+
+<section class="page-hero"><div class="wrap"><p class="eyebrow" data-reveal="fade">حقيبة التسوق</p><h1><span class="line"><span style="--i:0"><em>اختياراتك</em></span></span></h1></div></section>
+<div class="wrap cart-layout">
+  <div id="cartList" aria-live="polite"></div>
+  <aside class="cart-box" id="cartBox" aria-labelledby="co-h" hidden>
+    <h2 id="co-h">ملخص الطلب</h2>
+    <div class="sum-row"><span>المجموع الفرعي</span><span id="cartSub"></span></div>
+    <div class="sum-row"><strong>الإجمالي</strong><strong id="cartTotal"></strong></div>
+    <div class="notice" id="checkoutNotice" hidden style="margin-top:1.4rem"><strong>الطلب سيُفتح قريباً</strong>خدمة الطلب عبر واتساب قيد التجهيز. يرجى التواصل مع الاستوديو مباشرة لحجز عملك الفني.</div>
+    <form id="checkoutForm" novalidate>
+      <div class="field" data-field="name"><label for="cName">الاسم الكامل</label><input id="cName" name="name" dir="auto" autocomplete="name" required><span class="err" role="alert"></span></div>
+      <div class="field" data-field="phone"><label for="cPhone">رقم الهاتف</label><input id="cPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required><span class="err" role="alert"></span></div>
+      <div class="field" data-field="address"><label for="cAddr">عنوان التوصيل بالكامل</label><textarea id="cAddr" name="address" dir="auto" autocomplete="street-address" required></textarea><span class="err" role="alert"></span></div>
+      <div class="field"><label for="cNotes">ملاحظات إضافية (اختياري)</label><textarea id="cNotes" name="notes" dir="auto"></textarea></div>
+      <button class="btn btn--solid btn--block" type="submit">اطلب عبر واتساب</button>
+      <p class="fine">يُفتح طلبك كرسالة واتساب جاهزة، وكل ما عليك هو الضغط على إرسال.</p>
+    </form>
+  </aside>
+</div>
+</main>
+<div id="shell-footer"></div>
+<noscript><p style="padding:1rem;text-align:center">يرجى تفعيل جافاسكريبت لتصفح المجموعة.</p></noscript>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/products.js"></script>
+<script src="assets/js/tracking.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/checkout.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
